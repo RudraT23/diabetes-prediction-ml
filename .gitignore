@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local analysis data and generated files
+.ua/
+
+# Environments and local secrets
+.venv/
+venv/
+.env
+
+# Operating system and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.log
+
+# Local editor and assistant settings may contain credentials
+.vscode/
+.kilo/
